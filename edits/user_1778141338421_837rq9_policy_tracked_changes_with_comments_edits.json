@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "generated_timestamp": "2024-12-19T10:30:00Z",
+    "company_name": "dadwa",
+    "format_version": "ai_decision_operations",
+    "total_operations": 14,
+    "generator": "PolicyWorkflow v6.0",
+    "logo_path": "edits/user_1778141338421_837rq9_company_logo.png"
+  },
+  "instructions": {
+    "operations": [
+      {
+        "target_text": "<Company Name>",
+        "action": "replace",
+        "replacement": "dadwa",
+        "comment": "Company legal name replacement from onboarding data.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "<Company Name, Address>",
+        "action": "replace",
+        "replacement": "dadwa, dawdawd",
+        "comment": "Company name and address replacement from onboarding data.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "[ADD COMPANY LOGO]",
+        "action": "replace_with_logo",
+        "replacement": "airbnb.png",
+        "comment": "Company logo available for replacement.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "Guest Network Access: Visitors to the Company can access guest networks by registering with the office personnel, bypassing the need for a formal access request.",
+        "action": "comment",
+        "replacement": "",
+        "comment": "Company has physical office. Guest network access section retained as appropriate for office-based operations.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "Access to Program Source Code",
+        "action": "comment",
+        "replacement": "",
+        "comment": "Company uses Gitlab for version control. Source code access controls are relevant and retained.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "Password Management System",
+        "action": "delete",
+        "replacement": "",
+        "comment": "Company does not use a password management tool. Removing password management system section as it's not applicable.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "Password management systems should be user-friendly, aiding the Company's staff in adhering to password standards through the enforcement of password strength requirements such as minimum length and complexity, where possible.",
+        "action": "delete",
+        "replacement": "",
+        "comment": "Company does not use a password management tool. Removing password management system content as it's not applicable.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "All password storage and transmission must be secured using suitable cryptographic measures, via hashing or encryption.",
+        "action": "delete",
+        "replacement": "",
+        "comment": "Company does not use a password management tool. Removing password management system content as it's not applicable.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "All requests will be sent by email to <email>",
+        "action": "replace",
+        "replacement": "All requests will be sent through the Asana ticketing system",
+        "comment": "Company uses Asana for ticket management. Email = simple but no tracking; Ticketing system = proper audit trails; Chat = fast but informal; Manager approval = personal but creates bottlenecks.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "Administrators will conduct access rights reviews for user, administrator, and service accounts on a quarterly basis to ensure that user access is restricted to the systems necessary for their job responsibilities.",
+        "action": "replace",
+        "replacement": "Administrators will conduct access rights reviews for user, administrator, and service accounts on an annual basis to ensure that user access is restricted to the systems necessary for their job responsibilities.",
+        "comment": "Based on your organization size (4 people), we recommend annual reviews. Guidance: If you operate in highly critical industries with complex or large company structure (1000+ employees), you might consider monthly reviews. Small companies and startups can get away with annual reviews. Pick any frequency that works for your company. Auditors only care that you consistently follow whatever schedule you document here.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "The maximum time frame for access termination is set at <24 business hours>.",
+        "action": "replace",
+        "replacement": "The maximum time frame for access termination is set at 24 business hours.",
+        "comment": "Access termination timeframe set to recommended 24 business hours for prompt security response.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "<owner>",
+        "action": "replace",
+        "replacement": "wdawd",
+        "comment": "Policy owner email address replacement from user response.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "<Exceptions: IT Manager>",
+        "action": "replace",
+        "replacement": "CEO",
+        "comment": "Exception approver set to CEO as designated by user response.",
+        "comment_author": "Secfix AI"
+      },
+      {
+        "target_text": "<Violations: IT Manager>",
+        "action": "replace",
+        "replacement": "CEO",
+        "comment": "Violations reporter set to CEO as designated by user response.",
+        "comment_author": "Secfix AI"
+      }
+    ]
+  }
+}
