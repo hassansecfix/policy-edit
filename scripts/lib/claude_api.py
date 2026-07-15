@@ -59,7 +59,7 @@ def call_claude_api(prompt_content: str, questionnaire_content: str,
 
     try:
         message = client.messages.create(
-            model="claude-sonnet-4-20250514",  # Claude Sonnet model
+            model="claude-haiku-4-5-20251001",  # Claude Haiku 4.5 - fast/cheap, matches Sonnet 4 quality
             max_tokens=12000,
             temperature=0.0,  # Zero temperature for maximum consistency and deterministic output
             messages=[{
